@@ -1,0 +1,29 @@
+{
+  "site": "Hamza Abubakar Dewu Portfolio",
+  "items": [
+    {
+      "id": 1,
+      "title": "PID Temperature Control System",
+      "date": "2025",
+      "category": "Control Engineering",
+      "description": "A feedback-based system that automatically regulates temperature using a PID controller to minimize overshoot and improve stability.",
+      "image_url": "https://images.unsplash.com/photo-1558494949cc0d8dfe0cce7d17d0b9d0b?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": 2,
+      "title": "Smart Irrigation Control System",
+      "date": "2025",
+      "category": "Automation",
+      "description": "An embedded and logic-driven irrigation solution that monitors soil moisture and automates watering for efficient resource use.",
+      "image_url": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": 3,
+      "title": "DC Motor Speed Control with Feedback",
+      "date": "2025",
+      "category": "Embedded Systems",
+      "description": "A closed-loop motor control project focused on maintaining steady speed despite changes in load and operating conditions.",
+      "image_url": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=900&q=80"
+    }
+  ]
+}

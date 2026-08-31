@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Technical report for the static portfolio website." />
+    <title>Hamza Abubakar Dewu | Technical Report</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a href="index.html" class="brand" aria-label="Hamza Dewu Home">
+          <span class="brand-logo">H</span>
+          <span>HAMZA DEWU</span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Me</a>
+          <a href="education.html">Educational Background</a>
+          <a href="skills.html">Technical Skills</a>
+          <a href="projects.html">Projects</a>
+          <a href="interests.html">Hobbies &amp; Interests</a>
+          <a href="cv.html">CV</a>
+          <a href="contact.html">Contact Me</a>
+          <a href="report.html" class="active">Report</a>
+        </nav>
+        <a href="contact.html" class="nav-button">Connect</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="section-title">
+            <p class="eyebrow">Technical Report</p>
+            <h2>Portfolio Design and Web Standards</h2>
+          </div>
+
+          <div class="card" style="margin-bottom: 24px;">
+            <h3>Visual Design Rationale</h3>
+            <p>
+              The portfolio uses a dark professional theme with vibrant cyan, blue, and gold accents to communicate
+              engineering credibility and innovation. Visual hierarchy is strengthened through typography, spacing,
+              and section-based layouts to guide focus from introduction to qualifications, projects, and contact.
+            </p>
+          </div>
+
+          <div class="card" style="margin-bottom: 24px;">
+            <h3>JSON Data Structure</h3>
+            <p>
+              A structured JSON file was created in the <strong>data/data.json</strong> directory to model the project content.
+              Each object includes a unique ID, title, publication or project date, category, description, and image URL.
+              This representation makes the content easy to manage, extend, and reuse in future updates or API-driven integrations.
+            </p>
+          </div>
+
+          <div class="card" style="margin-bottom: 24px;">
+            <h3>HTTP/HTTPS and MIME Types</h3>
+            <p>
+              Static assets such as HTML pages, CSS files, and JSON data are served over HTTP/HTTPS, with browsers using
+              MIME types to decide how to render them correctly. HTML documents are served as text/html, CSS as text/css,
+              and JSON as application/json. These protocols ensure efficient delivery of the site while preserving
+              correct browser interpretation and rendering behavior.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>CMS Evaluation</h3>
+            <p>
+              Although CMS platforms such as WordPress are powerful for large-scale content management and non-technical editors,
+              this project was developed as a static XHTML/HTML5 and CSS-based site for clarity, speed, and minimal complexity.
+              The manual architecture allows direct control over structure, styling, accessibility, and performance without the
+              overhead of a database, plugins, or server-side processing. This format is particularly suitable for a personal portfolio,
+              student assignment, or lightweight academic showcase where content changes are infrequent and the site owner is comfortable
+              editing files directly. A CMS would become justified when the portfolio grows into a team-managed platform requiring frequent
+              updates, multiple editors, blog publishing workflows, or richer content management workflows. In those cases, a CMS can improve
+              maintainability and editorial control, but for a compact static personal site, the manual approach is more efficient and technically transparent.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <div>
+          <p>© 2026 Hamza Abubakar Dewu. All Rights Reserved.</p>
+          <p>500-Level Computer Engineering Student | Control Engineering</p>
+        </div>
+        <div class="footer-meta">
+          <span>Email: hamzaabubakardewu@gmail.com</span>
+          <span>Phone: +234 813 456 7890</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
